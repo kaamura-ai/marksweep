@@ -1,0 +1,11 @@
+name: marksweep
+title: Mark & Sweep （家政婦）
+description: A garbage collector for your AI agent's memory and workspace. Mark = measure and audit what is still live; Sweep = collect only the unmarked, behind an approval gate, by moving detail to canonical files and leaving one-line summaries with pointers. Generic core with per-agent surface-map adapters; the Muse adapter is the verified reference implementation.
+category: Work and knowledge
+include_in_prompt: false
+status: skeleton v0.1 (2026-12-08); name decided 2026-12-09 (user); publication account kaamura-ai (decided 2026-12-09, not yet published) — framework only, per-medium details to be grown in use
+naming:
+  decided: marksweep
+  signboards: Mark & Sweep (developer contexts) / 家政婦 (Japanese & Muse contexts)
+  rejected: agent-sweep (name taken, ★88), agent_housekeeping, agent-janitor, osouji, muse_housekeeping (former working name)
+generalization: core flow is agent-agnostic; per-agent surface maps (adapters) — Muse adapter verified, Claude Code / Codex / Gemini maps are provisional drafts
