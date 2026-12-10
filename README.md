@@ -77,9 +77,12 @@ on that agent. Everything else is marked **provisional**.
 
 ## Status
 
-**v0.1 — skeleton.** The flow, safety rules and the Muse surface map are proven;
-per-surface checklists are being grown in real use. The skill text (`SKILL.md`) is
-currently written in Japanese; the procedure itself is language-agnostic.
+**v0.2 — checklists filled from real audits.** The flow, safety rules and the Muse
+surface map are proven, and the per-surface checklists are now concrete: 32 items
+with measured thresholds from three real audit runs (2026-12-03 / 12-07 / 12-08).
+Two procedures remain honestly marked TODO in `SKILL.md` (group-index cleanup and
+workspace folder-abandonment criteria) until a real run covers them. The skill text
+is currently written in Japanese; the procedure itself is language-agnostic.
 
 ## License
 
